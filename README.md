@@ -43,4 +43,4 @@ I enjoy getting an idea working and improving it step by step. These projects sh
 ---
 
 **Technologien in diesen Projekten · Technologies in these projects**  
-Python · Flask · JavaScript · SQLite · C++ · HLSL · Blender
+Python · Flask · JavaScript · SQLite · C++ · Blender
